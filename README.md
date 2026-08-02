@@ -1,14 +1,14 @@
-# 📚 DSA Practice Repository
+📚 DSA Practice Repository
 
-Welcome to my Data Structures and Algorithms repository! 👋
+Welcome to my Data Structures and Algorithms repository! 
 
-This repository contains my solutions to DSA problems solved on platforms like **LeetCode** and **HackerRank**, organized by topic.
+This repository contains my solutions to DSA problems solved on platforms like LeetCode and HackerRank, organized by topic.
 
-## 👨‍💻 Language
+Language
 
-- Python 🐍
+- Python 
 
-## 📂 Topics Covered
+ Topics Covered
 
 - Arrays
 - Strings
@@ -28,14 +28,14 @@ This repository contains my solutions to DSA problems solved on platforms like *
 - Sorting
 - SQL
 
-## 🎯 Goals
+ Goals
 
 - Improve problem-solving skills
 - Master Data Structures and Algorithms
 - Prepare for coding interviews and campus placements
 - Solve 300+ DSA problems
 
-## 📈 Progress
+Progress
 
 | Topic | Solved |
 |--------|-------:|
@@ -60,4 +60,4 @@ This repository contains my solutions to DSA problems solved on platforms like *
 
 ---
 
-⭐ This repository documents my DSA learning journey with clean, well-organized Python solutions.
+This repository documents my DSA learning journey with clean, well-organized Python solutions.
