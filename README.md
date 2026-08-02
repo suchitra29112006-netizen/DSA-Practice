@@ -1,4 +1,4 @@
-📚 DSA Practice Repository
+DSA Practice Repository
 
 Welcome to my Data Structures and Algorithms repository! 
 
