@@ -1,0 +1,15 @@
+import re, sys
+
+for line in sys.stdin:
+    line = line.strip()
+    if not line:
+        continue
+    op, kind, text = line.split(';')
+    if op == 'S':
+        text = text[:-2] if kind == 'M' else text
+        print(' '.join(re.findall(r'[A-Z]?[a-z]+|[A-Z]+(?=[A-Z]|$)', text)).lower())
+    else:
+        words = text.title().split()
+        if kind != 'C':
+            words[0] = words[0].lower()
+        print(''.join(words) + ('()' if kind == 'M' else ''))
